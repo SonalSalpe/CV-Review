@@ -1,0 +1,501 @@
+candidate,req_key,expected,note
+jonas,degree,full,B.A. Business Administration
+jonas,b2b,full,10.6 years B2B field sales
+jonas,new customer,full,
+jonas,key account,full,
+jonas,crm,full,uses Salesforce in a job
+jonas,german,full,native
+jonas,english,full,C1
+jonas,driving,full,class B
+jonas,packaging,full,packaging
+jonas,trade fair,full,
+lena,degree,full,B.A. Betriebswirtschaftslehre
+lena,b2b,full,12.2 years B2B field sales
+lena,new customer,full,
+lena,key account,full,
+lena,crm,full,uses SAP CRM in a job
+lena,german,full,native
+lena,english,full,C1
+lena,driving,full,class B
+lena,packaging,full,food
+lena,trade fair,full,
+mehmet,degree,full,B.Eng. Packaging Technology
+mehmet,b2b,full,7.5 years B2B field sales
+mehmet,new customer,full,
+mehmet,key account,full,
+mehmet,crm,full,uses HubSpot in a job
+mehmet,german,full,native
+mehmet,english,full,C1
+mehmet,driving,full,class B
+mehmet,packaging,full,packaging
+mehmet,trade fair,partial,
+sophie,degree,full,M.Sc. Economics
+sophie,b2b,full,9.9 years B2B field sales
+sophie,new customer,full,
+sophie,key account,full,
+sophie,crm,full,uses Salesforce in a job
+sophie,german,full,native
+sophie,english,full,C2
+sophie,driving,full,class B
+sophie,packaging,full,beverage
+sophie,trade fair,full,
+lukas,degree,full,B.Sc. Wirtschaftsingenieurwesen
+lukas,b2b,full,11.5 years B2B field sales
+lukas,new customer,full,
+lukas,key account,full,
+lukas,crm,full,uses Salesforce in a job
+lukas,german,full,native
+lukas,english,full,C1
+lukas,driving,full,class B
+lukas,packaging,full,packaging
+lukas,trade fair,full,
+anna,degree,full,B.A. International Management
+anna,b2b,full,10.2 years B2B field sales
+anna,new customer,full,
+anna,key account,full,
+anna,crm,full,uses Salesforce in a job
+anna,german,full,C2
+anna,english,full,C1
+anna,driving,full,class B
+anna,packaging,partial,"UNSURE: consumer goods (cosmetics), not packaging or food"
+anna,trade fair,full,
+tobias,degree,full,Dipl.-Ing. Mechanical Engineering
+tobias,b2b,full,14.2 years B2B field sales
+tobias,new customer,full,
+tobias,key account,full,
+tobias,crm,full,uses Salesforce in a job
+tobias,german,full,native
+tobias,english,full,C1
+tobias,driving,full,class B
+tobias,packaging,full,packaging
+tobias,trade fair,full,
+julia,degree,full,B.A. Business Administration
+julia,b2b,full,9.9 years B2B field sales
+julia,new customer,full,
+julia,key account,full,
+julia,crm,full,uses Microsoft Dynamics 365 in a job
+julia,german,full,native
+julia,english,full,B2 meets 'B2 or higher'
+julia,driving,full,class B
+julia,packaging,full,food
+julia,trade fair,partial,
+felix,degree,full,B.A. Business Administration
+felix,b2b,full,8.8 years B2B field sales
+felix,new customer,full,
+felix,key account,full,
+felix,crm,full,uses Salesforce in a job
+felix,german,full,native
+felix,english,full,C1
+felix,driving,full,class B
+felix,packaging,not_found,
+felix,trade fair,not_found,
+marie,degree,partial,UNSURE: commercial apprenticeship - 'comparable qualification'?
+marie,b2b,full,10.9 years B2B field sales
+marie,new customer,full,
+marie,key account,full,
+marie,crm,full,uses SAP CRM in a job
+marie,german,full,native
+marie,english,full,B2 meets 'B2 or higher'
+marie,driving,full,class B
+marie,packaging,full,food
+marie,trade fair,partial,
+ahmed,degree,full,B.Sc. Industrial Engineering
+ahmed,b2b,full,8.5 years B2B field sales
+ahmed,new customer,full,
+ahmed,key account,full,
+ahmed,crm,partial,CRM only named in the skills list
+ahmed,german,full,C1
+ahmed,english,full,C2
+ahmed,driving,full,class B
+ahmed,packaging,full,packaging
+ahmed,trade fair,partial,
+katharina,degree,full,B.A. Business Administration
+katharina,b2b,full,7.9 years B2B field sales
+katharina,new customer,full,
+katharina,key account,partial,
+katharina,crm,full,uses Salesforce in a job
+katharina,german,full,native
+katharina,english,partial,"B1, below B2"
+katharina,driving,full,class B
+katharina,packaging,full,food
+katharina,trade fair,full,
+niklas,degree,full,B.A. Business Administration
+niklas,b2b,partial,only 2.2 years B2B field sales
+niklas,new customer,full,
+niklas,key account,partial,
+niklas,crm,full,uses HubSpot in a job
+niklas,german,full,native
+niklas,english,full,C1
+niklas,driving,full,class B
+niklas,packaging,full,packaging
+niklas,trade fair,partial,
+elif,degree,full,B.A. Betriebswirtschaftslehre
+elif,b2b,full,9.4 years B2B field sales
+elif,new customer,full,
+elif,key account,full,
+elif,crm,full,uses Salesforce in a job
+elif,german,full,native
+elif,english,full,C1
+elif,driving,full,class B
+elif,packaging,partial,"UNSURE: plastics supplier, close to packaging"
+elif,trade fair,full,
+david,degree,full,B.A. Business Administration
+david,b2b,full,10.8 years B2B field sales
+david,new customer,full,
+david,key account,full,
+david,crm,full,uses Salesforce in a job
+david,german,full,native
+david,english,full,C1
+david,driving,not_found,no licence in the CV
+david,packaging,not_found,
+david,trade fair,partial,
+merle,degree,partial,B.A. Communication Studies (other field)
+merle,b2b,full,8.5 years B2B field sales
+merle,new customer,full,
+merle,key account,full,
+merle,crm,full,uses Salesforce in a job
+merle,german,full,native
+merle,english,full,C1
+merle,driving,full,class B
+merle,packaging,full,food
+merle,trade fair,full,
+sebastian,degree,full,B.A. Business Administration
+sebastian,b2b,full,11.9 years B2B field sales
+sebastian,new customer,full,
+sebastian,key account,full,
+sebastian,crm,partial,CRM only as a certificate
+sebastian,german,full,native
+sebastian,english,full,B2 meets 'B2 or higher'
+sebastian,driving,full,class B
+sebastian,packaging,not_found,
+sebastian,trade fair,partial,
+laura,degree,full,M.A. Betriebswirtschaftslehre
+laura,b2b,full,9.7 years B2B field sales
+laura,new customer,partial,
+laura,key account,full,
+laura,crm,full,uses Salesforce in a job
+laura,german,full,native
+laura,english,full,C1
+laura,driving,full,class B
+laura,packaging,full,beverage
+laura,trade fair,partial,
+florian,degree,full,B.Eng. Mechanical Engineering
+florian,b2b,full,12.6 years B2B field sales
+florian,new customer,full,
+florian,key account,full,
+florian,crm,full,uses SAP CRM in a job
+florian,german,full,native
+florian,english,full,C1
+florian,driving,full,class B
+florian,packaging,not_found,
+florian,trade fair,full,
+svenja,degree,full,B.A. Business Administration
+svenja,b2b,full,9.7 years B2B field sales
+svenja,new customer,full,
+svenja,key account,full,
+svenja,crm,full,uses HubSpot in a job
+svenja,german,full,native
+svenja,english,partial,"B1, below B2"
+svenja,driving,full,class B
+svenja,packaging,full,food
+svenja,trade fair,not_found,
+patrick,degree,full,B.A. Business Administration
+patrick,b2b,full,10.6 years B2B field sales
+patrick,new customer,full,
+patrick,key account,full,
+patrick,crm,full,uses Salesforce in a job
+patrick,german,partial,"B2, below C1"
+patrick,english,full,C2
+patrick,driving,full,class B
+patrick,packaging,full,packaging
+patrick,trade fair,full,
+nadine,degree,full,B.A. Business Administration
+nadine,b2b,partial,"no field sales, 11.1 years B2B inside sales"
+nadine,new customer,partial,
+nadine,key account,partial,
+nadine,crm,full,uses Salesforce in a job
+nadine,german,full,native
+nadine,english,full,C1
+nadine,driving,full,class B
+nadine,packaging,full,packaging
+nadine,trade fair,partial,
+dominik,degree,full,"MBA, B.A. Business Administration"
+dominik,b2b,full,15.5 years B2B field sales
+dominik,new customer,full,
+dominik,key account,full,
+dominik,crm,full,uses Salesforce in a job
+dominik,german,full,native
+dominik,english,full,C1
+dominik,driving,full,class B
+dominik,packaging,full,packaging
+dominik,trade fair,full,
+carla,degree,full,B.A. Business Administration
+carla,b2b,full,8.9 years B2B field sales
+carla,new customer,full,
+carla,key account,full,
+carla,crm,full,uses Salesforce in a job
+carla,german,full,UNSURE: 'fluent' without a CEFR level
+carla,english,full,C1
+carla,driving,full,class B
+carla,packaging,full,food
+carla,trade fair,partial,
+yusuf,degree,partial,UNSURE: commercial apprenticeship - 'comparable qualification'?
+yusuf,b2b,partial,only 1.5 years B2B field sales
+yusuf,new customer,partial,
+yusuf,key account,partial,
+yusuf,crm,full,uses HubSpot in a job
+yusuf,german,full,native
+yusuf,english,partial,"B1, below B2"
+yusuf,driving,full,class B
+yusuf,packaging,not_found,
+yusuf,trade fair,not_found,
+ines,degree,full,B.A. Business Administration
+ines,b2b,full,10.5 years B2B field sales
+ines,new customer,full,
+ines,key account,full,
+ines,crm,full,uses Salesforce in a job
+ines,german,full,native
+ines,english,full,C1
+ines,driving,full,class B
+ines,packaging,full,food
+ines,trade fair,full,
+matteo,degree,full,B.A. Economics
+matteo,b2b,full,11.3 years B2B field sales
+matteo,new customer,full,
+matteo,key account,full,
+matteo,crm,full,uses Salesforce in a job
+matteo,german,not_found,"UNSURE: B1 is named, but far below C1"
+matteo,english,full,C1
+matteo,driving,full,class B
+matteo,packaging,full,food
+matteo,trade fair,full,
+olga,degree,partial,M.A. Linguistics (other field)
+olga,b2b,partial,only 1.8 years B2B field sales
+olga,new customer,full,
+olga,key account,partial,
+olga,crm,full,uses Pipedrive in a job
+olga,german,full,C1
+olga,english,full,C1
+olga,driving,full,class B
+olga,packaging,not_found,
+olga,trade fair,not_found,
+piotr,degree,not_found,no degree
+piotr,b2b,partial,"no field sales, 4.7 years B2B inside sales"
+piotr,new customer,partial,
+piotr,key account,partial,
+piotr,crm,partial,CRM only as a certificate
+piotr,german,full,C1
+piotr,english,full,B2 meets 'B2 or higher'
+piotr,driving,full,class B
+piotr,packaging,full,food
+piotr,trade fair,not_found,
+greta,degree,full,B.A. Marketing Management
+greta,b2b,partial,only 1.9 years B2B field sales
+greta,new customer,partial,
+greta,key account,partial,"UNSURE: key accounts only claimed in the profile text, no job shows it"
+greta,crm,not_found,
+greta,german,full,native
+greta,english,full,C1
+greta,driving,full,class B
+greta,packaging,full,food
+greta,trade fair,full,
+henrik,degree,full,B.A. Business Administration
+henrik,b2b,partial,only 1.2 years B2B field sales
+henrik,new customer,partial,
+henrik,key account,not_found,
+henrik,crm,not_found,
+henrik,german,full,C1
+henrik,english,full,C2
+henrik,driving,full,class B
+henrik,packaging,not_found,
+henrik,trade fair,not_found,
+leonie,degree,partial,UNSURE: commercial apprenticeship - 'comparable qualification'?
+leonie,b2b,not_found,no B2B sales
+leonie,new customer,not_found,
+leonie,key account,partial,
+leonie,crm,full,uses SAP CRM in a job
+leonie,german,full,native
+leonie,english,partial,"B1, below B2"
+leonie,driving,full,class B
+leonie,packaging,full,packaging
+leonie,trade fair,not_found,
+malte,degree,not_found,no degree
+malte,b2b,not_found,no B2B sales
+malte,new customer,not_found,
+malte,key account,not_found,
+malte,crm,not_found,
+malte,german,full,native
+malte,english,full,B2 meets 'B2 or higher'
+malte,driving,full,class B
+malte,packaging,full,"UNSURE: 10 years at a food company, but in customer service"
+malte,trade fair,not_found,
+ayse,degree,full,B.A. Business Administration
+ayse,b2b,not_found,no B2B sales
+ayse,new customer,not_found,
+ayse,key account,not_found,
+ayse,crm,not_found,
+ayse,german,full,native
+ayse,english,full,B2 meets 'B2 or higher'
+ayse,driving,not_found,no licence in the CV
+ayse,packaging,not_found,
+ayse,trade fair,not_found,
+fabian,degree,full,B.A. Marketing Management
+fabian,b2b,not_found,no B2B sales
+fabian,new customer,not_found,
+fabian,key account,not_found,
+fabian,crm,not_found,
+fabian,german,full,native
+fabian,english,full,C1
+fabian,driving,full,class B
+fabian,packaging,full,packaging
+fabian,trade fair,full,
+theresa,degree,full,B.A. Business Administration
+theresa,b2b,not_found,no B2B sales
+theresa,new customer,partial,
+theresa,key account,not_found,
+theresa,crm,full,uses HubSpot in a job
+theresa,german,full,native
+theresa,english,full,C1
+theresa,driving,full,class B
+theresa,packaging,not_found,
+theresa,trade fair,not_found,
+kemal,degree,partial,UNSURE: commercial apprenticeship - 'comparable qualification'?
+kemal,b2b,not_found,no B2B sales
+kemal,new customer,not_found,
+kemal,key account,not_found,
+kemal,crm,not_found,
+kemal,german,full,native
+kemal,english,partial,"B1, below B2"
+kemal,driving,full,class B
+kemal,packaging,not_found,
+kemal,trade fair,not_found,
+birte,degree,partial,B.A. Event Management (other field)
+birte,b2b,not_found,no B2B sales
+birte,new customer,not_found,
+birte,key account,not_found,
+birte,crm,not_found,
+birte,german,full,native
+birte,english,full,C1
+birte,driving,full,class B
+birte,packaging,not_found,UNSURE: event agency; organised fairs such as FachPack for clients
+birte,trade fair,full,
+moritz,degree,full,B.Sc. Betriebswirtschaftslehre
+moritz,b2b,not_found,0.5 years field sales
+moritz,new customer,partial,
+moritz,key account,not_found,
+moritz,crm,not_found,
+moritz,german,full,native
+moritz,english,full,C1
+moritz,driving,full,class B
+moritz,packaging,full,packaging
+moritz,trade fair,not_found,
+jana,degree,not_found,no degree
+jana,b2b,not_found,no B2B sales
+jana,new customer,not_found,
+jana,key account,not_found,
+jana,crm,not_found,
+jana,german,full,native
+jana,english,full,B2 meets 'B2 or higher'
+jana,driving,not_found,no licence in the CV
+jana,packaging,not_found,
+jana,trade fair,not_found,
+ole,degree,not_found,UNSURE: non-commercial apprenticeship
+ole,b2b,not_found,no B2B sales
+ole,new customer,not_found,
+ole,key account,not_found,
+ole,crm,not_found,
+ole,german,full,native
+ole,english,partial,"B1, below B2"
+ole,driving,full,class B
+ole,packaging,partial,"UNSURE: restaurant kitchen, not the food industry"
+ole,trade fair,not_found,
+frieda,degree,not_found,UNSURE: non-commercial apprenticeship
+frieda,b2b,not_found,no B2B sales
+frieda,new customer,not_found,
+frieda,key account,not_found,
+frieda,crm,not_found,
+frieda,german,full,native
+frieda,english,partial,"B1, below B2"
+frieda,driving,full,class B
+frieda,packaging,not_found,
+frieda,trade fair,not_found,
+rafael,degree,partial,B.Sc. Computer Science (other field)
+rafael,b2b,not_found,no B2B sales
+rafael,new customer,not_found,
+rafael,key account,not_found,
+rafael,crm,partial,"UNSURE: built a Salesforce integration as a developer, did not use the CRM in sales"
+rafael,german,partial,"B2, below C1"
+rafael,english,full,C1
+rafael,driving,not_found,no licence in the CV
+rafael,packaging,not_found,
+rafael,trade fair,not_found,
+zoe,degree,partial,M.Ed. Primary Education (other field)
+zoe,b2b,not_found,no B2B sales
+zoe,new customer,not_found,
+zoe,key account,not_found,
+zoe,crm,not_found,
+zoe,german,full,native
+zoe,english,full,C1
+zoe,driving,full,class B
+zoe,packaging,not_found,
+zoe,trade fair,not_found,
+vincent,degree,full,B.A. Accounting and Finance
+vincent,b2b,not_found,no B2B sales
+vincent,new customer,not_found,
+vincent,key account,not_found,
+vincent,crm,not_found,
+vincent,german,full,native
+vincent,english,full,C1
+vincent,driving,full,class B
+vincent,packaging,not_found,
+vincent,trade fair,not_found,
+wiebke,degree,not_found,UNSURE: non-commercial apprenticeship
+wiebke,b2b,not_found,no B2B sales
+wiebke,new customer,not_found,
+wiebke,key account,not_found,
+wiebke,crm,not_found,
+wiebke,german,full,native
+wiebke,english,not_found,"UNSURE: A2 is named, but far below B2"
+wiebke,driving,full,class B
+wiebke,packaging,full,"UNSURE: works in a packaging company, but in the warehouse"
+wiebke,trade fair,not_found,
+arjun,degree,partial,M.Sc. Data Science (other field)
+arjun,b2b,not_found,no B2B sales
+arjun,new customer,not_found,
+arjun,key account,not_found,
+arjun,crm,not_found,
+arjun,german,not_found,"UNSURE: B1 is named, but far below C1"
+arjun,english,full,C2
+arjun,driving,not_found,no licence in the CV
+arjun,packaging,not_found,
+arjun,trade fair,not_found,
+mirela,degree,partial,B.Sc. Food Chemistry (other field)
+mirela,b2b,not_found,no B2B sales
+mirela,new customer,not_found,
+mirela,key account,not_found,
+mirela,crm,not_found,
+mirela,german,full,C1
+mirela,english,full,B2 meets 'B2 or higher'
+mirela,driving,full,class B
+mirela,packaging,full,food
+mirela,trade fair,not_found,
+konstantin,degree,not_found,UNSURE: non-commercial apprenticeship
+konstantin,b2b,not_found,"UNSURE: field-based at B2B customers, but service, not sales"
+konstantin,new customer,not_found,
+konstantin,key account,not_found,
+konstantin,crm,not_found,
+konstantin,german,full,native
+konstantin,english,partial,"B1, below B2"
+konstantin,driving,full,class B
+konstantin,packaging,full,packaging
+konstantin,trade fair,not_found,
+selin,degree,partial,B.A. Psychology (other field)
+selin,b2b,not_found,no B2B sales
+selin,new customer,not_found,
+selin,key account,not_found,
+selin,crm,not_found,
+selin,german,full,native
+selin,english,full,C1
+selin,driving,full,class B
+selin,packaging,not_found,
+selin,trade fair,partial,"UNSURE: career fairs, not trade fairs"

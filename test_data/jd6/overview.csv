@@ -1,0 +1,51 @@
+﻿candidate,file,language,layout,group,expected_fit,expected_fit_pct,b2b_field_years,what_it_tests,degree,b2b,acq,ka,crm,german,english,licence,industry,fairs
+jonas,CV_Jonas_Albers.docx,en,classic,strong,strong,100,10.6,Clear strong match,full,full,full,full,full,full,full,full,full,full
+lena,CV_Lena_Brandt.docx,de,classic,strong,strong,100,12.2,"Strong match, German CV",full,full,full,full,full,full,full,full,full,full
+sophie,CV_Sophie_Hartmann.docx,en,table,strong,strong,100,9.9,Strong; experience in a table layout,full,full,full,full,full,full,full,full,full,full
+lukas,CV_Lukas_Petersen.pdf,de,twocol,strong,strong,100,11.5,"Strong; two-column PDF, German",full,full,full,full,full,full,full,full,full,full
+tobias,CV_Tobias_Lange.docx,en,classic,strong,strong,100,14.2,"Strong; long career, engineering background",full,full,full,full,full,full,full,full,full,full
+dominik,CV_Dominik_Hoffmann.docx,en,classic,tricky,strong,100,15.5,"Overqualified (15 years, Head of Sales)",full,full,full,full,full,full,full,full,full,full
+ines,CV_Ines_Lorenz.pdf,en,twocol,tricky,strong,100,10.5,Career gap 2020-2022,full,full,full,full,full,full,full,full,full,full
+mehmet,CV_Mehmet_Yilmaz.pdf,en,simple,strong,strong,98,7.5,Strong; engineering degree; CRM other than Salesforce,full,full,full,full,full,full,full,full,full,partial
+anna,CV_Anna_Kowalski.docx,en,summary,strong,strong,98,10.2,"Strong in sales, but cosmetics instead of packaging/food (nice-to-have partial)",full,full,full,full,full,full,full,full,partial,full
+julia,CV_Julia_Neumann.pdf,en,simple,strong,strong,98,9.9,Strong; English exactly B2 (meets 'B2 or higher'),full,full,full,full,full,full,full,full,full,partial
+elif,CV_Elif_Demir.docx,de,classic,good,strong,98,9.4,"Strong sales, plastics industry (nice-to-have unsure)",full,full,full,full,full,full,full,full,partial,full
+merle,CV_Merle_Wolf.docx,en,table,good,strong,98,8.5,Degree in an unrelated field (communication studies),partial,full,full,full,full,full,full,full,full,full
+carla,CV_Carla_Ruiz.docx,en,table,tricky,strong,98,8.9,German 'fluent' without a CEFR level,full,full,full,full,full,full,full,full,full,partial
+marie,CV_Marie_Becker.docx,de,table,good,strong,95,10.9,Good; commercial apprenticeship instead of a degree ('comparable qualification'?),partial,full,full,full,full,full,full,full,full,partial
+florian,CV_Florian_Krause.docx,en,classic,good,strong,95,12.6,"Strong sales, machinery industry",full,full,full,full,full,full,full,full,not_found,full
+ahmed,CV_Ahmed_Hassan.docx,en,classic,good,good,93,8.5,"CRM only named in the skills list, never in a job",full,full,full,full,partial,full,full,full,full,partial
+patrick,CV_Patrick_Byrne.docx,en,classic,tricky,good,93,10.6,German only B2 (C1 required); English native,full,full,full,full,full,partial,full,full,full,full
+felix,CV_Felix_Schulz.docx,en,classic,good,good,90,8.8,"Good sales profile, IT industry, no trade fairs",full,full,full,full,full,full,full,full,not_found,not_found
+laura,CV_Laura_Richter.pdf,de,simple,good,good,90,9.7,New-customer acquisition only partly shown,full,full,partial,full,full,full,full,full,full,partial
+svenja,CV_Svenja_Meyer.docx,en,summary,good,good,90,9.7,English B1 and no trade fairs,full,full,full,full,full,full,partial,full,full,not_found
+katharina,CV_Katharina_Vogel.pdf,en,twocol,good,good,88,7.9,English B1 (below B2); key accounts only partly,full,full,full,partial,full,full,partial,full,full,full
+sebastian,CV_Sebastian_Koch.docx,en,classic,good,good,88,11.9,"CRM only as a certificate/course, no CRM use in a job",full,full,full,full,partial,full,full,full,not_found,partial
+matteo,CV_Matteo_Romano.docx,en,classic,tricky,good,86,11.3,"Strong sales, but German only B1",full,full,full,full,full,not_found,full,full,full,full
+niklas,CV_Niklas_Wagner.docx,en,summary,good,good,83,2.2,Only about 2 years FIELD sales (plus 3 years inside sales): years partly met,full,partial,full,partial,full,full,full,full,full,partial
+david,CV_David_Fischer.pdf,en,simple,good,good,83,10.8,No driving licence mentioned,full,full,full,full,full,full,full,not_found,not_found,partial
+nadine,CV_Nadine_Keller.pdf,en,simple,tricky,medium,76,0.0,"7 years INSIDE sales, no field sales",full,partial,partial,partial,full,full,full,full,full,partial
+olga,CV_Olga_Ivanova.pdf,en,simple,tricky,medium,74,1.8,Linguistics degree; mostly inside sales; Pipedrive as CRM,partial,partial,full,partial,full,full,full,full,not_found,not_found
+greta,CV_Greta_Jansen.docx,de,table,tricky,medium,69,1.9,"Claims key account experience in the profile, the jobs do not show it; fairs from marketing",full,partial,partial,partial,not_found,full,full,full,full,full
+piotr,CV_Piotr_Nowak.docx,en,summary,tricky,medium,64,0.0,"Certificates (Key Account Manager, Salesforce) without matching work experience; no degree",not_found,partial,partial,partial,partial,full,full,full,full,not_found
+yusuf,CV_Yusuf_Aydin.docx,de,classic,tricky,medium,62,1.5,Mostly retail (B2C); only 1.5 years B2B field sales,partial,partial,partial,partial,full,full,partial,full,not_found,not_found
+theresa,CV_Theresa_Brunner.pdf,en,twocol,weak,weak,55,0.0,18 months inside sales only,full,not_found,partial,not_found,full,full,full,full,not_found,not_found
+henrik,CV_Henrik_Larsen.docx,en,classic,weak,weak,52,1.2,"Graduate, 14 months field sales as a trainee",full,partial,partial,not_found,not_found,full,full,full,not_found,not_found
+leonie,CV_Leonie_Baumann.pdf,de,simple,weak,weak,52,0.0,"Sales assistant (back office), not a salesperson",partial,not_found,not_found,partial,full,full,partial,full,full,not_found
+moritz,CV_Moritz_Engel.docx,de,table,weak,weak,50,0.5,"Graduate, 6 months field sales",full,not_found,partial,not_found,not_found,full,full,full,full,not_found
+fabian,CV_Fabian_Roth.docx,de,classic,weak,weak,48,0.0,"Marketing in packaging, organised trade fairs, no sales",full,not_found,not_found,not_found,not_found,full,full,full,full,full
+birte,CV_Birte_Hansen.docx,en,classic,weak,weak,40,0.0,"Trade fair expert, no sales",partial,not_found,not_found,not_found,not_found,full,full,full,not_found,full
+mirela,CV_Mirela_Popescu.pdf,en,simple,off,weak,40,0.0,Food lab technician,partial,not_found,not_found,not_found,not_found,full,full,full,full,not_found
+malte,CV_Malte_Schroeder.docx,en,classic,weak,weak,38,0.0,"Customer service only, but in the food industry",not_found,not_found,not_found,not_found,not_found,full,full,full,full,not_found
+vincent,CV_Vincent_Weber.docx,en,classic,off,weak,38,0.0,Accountant with a business degree,full,not_found,not_found,not_found,not_found,full,full,full,not_found,not_found
+selin,CV_Selin_Ozturk.docx,en,table,off,weak,38,0.0,HR recruiter; 'career fairs' is not 'trade fairs',partial,not_found,not_found,not_found,not_found,full,full,full,not_found,partial
+zoe,CV_Zoe_Klein.docx,en,table,off,weak,36,0.0,Teacher,partial,not_found,not_found,not_found,not_found,full,full,full,not_found,not_found
+konstantin,CV_Konstantin_Bauer.docx,en,classic,off,no fit,33,0.0,Field SERVICE technician at packaging customers (not sales),not_found,not_found,not_found,not_found,not_found,full,partial,full,full,not_found
+kemal,CV_Kemal_Arslan.docx,en,summary,weak,no fit,31,0.0,"Car sales to private customers (B2C), negotiation but not B2B",partial,not_found,not_found,not_found,not_found,full,partial,full,not_found,not_found
+ole,CV_Ole_Martens.docx,en,classic,off,no fit,31,0.0,"Chef (food, but gastronomy)",not_found,not_found,not_found,not_found,not_found,full,partial,full,partial,not_found
+ayse,CV_Ayse_Kaya.docx,en,table,weak,no fit,29,0.0,"Retail store manager (B2C), business degree",full,not_found,not_found,not_found,not_found,full,full,not_found,not_found,not_found
+frieda,CV_Frieda_Sommer.docx,de,classic,off,no fit,29,0.0,Nurse,not_found,not_found,not_found,not_found,not_found,full,partial,full,not_found,not_found
+wiebke,CV_Wiebke_Thomsen.pdf,de,twocol,off,no fit,29,0.0,Warehouse worker in packaging; English A2,not_found,not_found,not_found,not_found,not_found,full,not_found,full,full,not_found
+jana,CV_Jana_Voigt.pdf,en,simple,weak,no fit,24,0.0,B2C telesales,not_found,not_found,not_found,not_found,not_found,full,full,not_found,not_found,not_found
+rafael,CV_Rafael_Costa.pdf,en,simple,off,no fit,24,0.0,"Developer; 'Salesforce' appears, but as an integration project",partial,not_found,not_found,not_found,partial,partial,full,not_found,not_found,not_found
+arjun,CV_Arjun_Mehta.docx,en,summary,off,no fit,12,0.0,Data analyst,partial,not_found,not_found,not_found,not_found,not_found,full,not_found,not_found,not_found

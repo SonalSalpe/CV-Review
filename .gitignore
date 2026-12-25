@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# App data (caches, saved results, CV copies)
+.last_results/
+.checklist_cache/
+data/
+results_*/
+
+# Secrets and local settings
+.env
+
+# Real CVs and job descriptions: never commit personal data
+app/test_files/
+app/jd_files/
+app/test_files_*/
+app/answer_key*.csv
+*.pdf
+*.docx
+# ...except the fictional test data
+!test_data/**/*.pdf
+!test_data/**/*.docx
+!docs/**

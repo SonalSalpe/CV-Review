@@ -1,0 +1,21 @@
+# GPU add-on. Used ONLY when named on the command line:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
+# Without this file everything runs on the CPU.
+#
+# Needs an NVIDIA GPU with a current driver, plus:
+#   Linux:   NVIDIA Container Toolkit
+#   Windows: Docker Desktop with the WSL 2 backend (GPU support is built in)
+# Only Ollama uses the GPU: Qwen (judging) and bge-m3 (search) both run there.
+
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: ${GPU_COUNT:-all}      # or a number, e.g. GPU_COUNT=1
+              capabilities: [gpu]
+    environment:
+      - OLLAMA_KEEP_ALIVE=30m
+      - NVIDIA_VISIBLE_DEVICES=${NVIDIA_VISIBLE_DEVICES:-all}   # e.g. 0 or 0,1 to pick GPUs

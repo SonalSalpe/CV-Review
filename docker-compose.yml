@@ -1,0 +1,52 @@
+# Start on CPU:   docker compose up -d --build
+# Start on GPU:   docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d --build
+#                 (or ./start.sh --gpu  /  .\start.ps1 -Gpu)
+# Then open:      http://localhost:8501
+# First start downloads the models (about 6 GB), so it takes a while once.
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama:/root/.ollama            # downloaded models are kept here
+    environment:
+      - OLLAMA_KEEP_ALIVE=30m           # keep models in memory between CVs
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+  # One-off job: downloads the two models, then exits. Instant on later starts.
+  models:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    entrypoint: ["sh", "-c", "ollama pull ${LLM_MODEL:-qwen2.5:7b} && ollama pull ${EMBED_MODEL:-bge-m3}"]
+    restart: "no"
+
+  app:
+    build: .
+    image: cv-review:latest
+    depends_on:
+      models:
+        condition: service_completed_successfully
+    ports:
+      - "8501:8501"
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+      - LLM_MODEL=${LLM_MODEL:-qwen2.5:7b}
+      - EMBED_MODEL=${EMBED_MODEL:-bge-m3}
+      - AUTO_FULL=${AUTO_FULL:-0.60}
+      - AUTO_PARTIAL=${AUTO_PARTIAL:-0.50}
+    volumes:
+      - app-data:/data                  # checklist cache + last results
+    restart: unless-stopped
+
+volumes:
+  ollama:
+  app-data:

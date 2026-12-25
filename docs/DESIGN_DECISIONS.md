@@ -58,7 +58,6 @@ What the tool is not: it is not a hiring decision maker, not a bias detector, an
 ## 2. The design in one picture
 
 ```mermaid
-%%{init: {"theme": "neutral"}}%%
 flowchart TB
     subgraph row1 [" "]
         direction LR
@@ -69,6 +68,8 @@ flowchart TB
         E["5 Judge<br/>one requirement at a time"] --> F["6 Check<br/>years, degree, language level, lists"] --> G["7 Score<br/>weighted sum"] --> H["8 Explain<br/>plain words and the CV line"]
     end
     row1 --> row2
+    classDef plain fill:none,stroke:#888888
+    class A,B,C,D,E,F,G,H plain
     style row1 fill:none,stroke:none
     style row2 fill:none,stroke:none
 ```
